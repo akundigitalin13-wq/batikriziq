@@ -1,308 +1,661 @@
+
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#171916">
-  <meta name="description"
-    content="Batik Riziq Pekalongan — menyediakan kemeja batik pria, pakaian batik wanita, gamis wanita, dan pakaian batik anak usia 1–12 tahun. Grosir dan eceran.">
+  <meta name="description" content="Batik Riziq Pekalongan menyediakan kemeja batik pria, pakaian batik wanita, gamis wanita, dan pakaian batik anak usia 1–12 tahun.">
   <title>Batik Riziq | Pakaian Batik Pria, Wanita & Anak</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div class="topline">PAKAIAN BATIK PEKALONGAN • PRIA • WANITA • ANAK • GROSIR & ECERAN</div>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#beranda"><span class="brand-mark">R</span><span><strong>BATIK
-            RIZIQ</strong><small>PAKAIAN BATIK PEKALONGAN</small></span></a>
-      <nav class="navlinks" id="navlinks"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a
-          href="#produk">Koleksi</a><a href="#video">Video</a><a href="#keunggulan">Keunggulan</a><a href="#galeri">Galeri</a><a
-          href="#kontak">Kontak</a></nav>
-      <div class="nav-actions"><button class="icon-btn" id="themeBtn" aria-label="Ganti tema">☾</button><button
-          class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button></div>
+
+<div class="topline">PAKAIAN BATIK PEKALONGAN • PRIA • WANITA • ANAK • GROSIR & ECERAN</div>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#beranda">
+      <span class="brand-mark">R</span>
+      <span>
+        <strong>BATIK RIZIQ</strong>
+        <small>PAKAIAN BATIK PEKALONGAN</small>
+      </span>
+    </a>
+
+    <nav class="navlinks" id="navlinks">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#produk">Koleksi</a>
+      <a href="#video">Video</a>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Ganti tema">☾</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="hero" id="beranda">
-      <div class="container hero-grid">
-        <div class="reveal">
-          <div class="eyebrow">Pakaian batik untuk seluruh keluarga</div>
-          <h1>Tampil Menawan,<br><span>Dengan Pakaian Batik.</span></h1>
-          <p class="hero-copy">Selamat datang di Batik Riziq. Kami menyediakan kemeja batik pria, pakaian batik wanita, gamis wanita, dan pakaian batik anak untuk melengkapi kebutuhan keluarga.</p>
-          <div class="hero-buttons"><a class="btn" href="#produk">Jelajahi Koleksi <span>→</span></a><a
-              class="btn outline" href="#tentang">Kenali Kami</a></div>
-          <div class="hero-note">
-            <div class="stat"><strong>Grosir</strong><span>Pembelian jumlah banyak</span></div>
-            <div class="stat"><strong>Eceran</strong><span>Pilihan satuan</span></div>
-            <div class="stat"><strong>Semua Usia</strong><span>Pria, wanita, dan anak</span></div>
-          </div>
+<main>
+
+  <!-- BERANDA -->
+  <section class="hero" id="beranda">
+    <div class="container hero-grid">
+
+      <div class="reveal">
+        <div class="eyebrow">Pakaian batik untuk seluruh keluarga</div>
+
+        <h1>Tampil Menawan,<br><span>Dengan Pakaian Batik.</span></h1>
+
+        <p class="hero-copy">
+          Selamat datang di Batik Riziq. Kami menyediakan kemeja batik pria,
+          pakaian batik wanita, gamis wanita, dan pakaian batik anak
+          untuk melengkapi kebutuhan keluarga.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn" href="#produk">Jelajahi Koleksi →</a>
+          <a class="btn outline" href="#tentang">Kenali Kami</a>
         </div>
-        <div class="hero-photo reveal"><img src="assets/batik-riziq-beranda.png"
-            alt="Foto asli tampak depan toko Batik Riziq Pekalongan" loading="eager" fetchpriority="high">
-          <div class="photo-label"><strong>Batik Riziq</strong><span>Pilihan pakaian batik grosir dan eceran</span>
+
+        <div class="hero-note">
+          <div class="stat">
+            <strong>Grosir</strong>
+            <span>Pembelian jumlah banyak</span>
+          </div>
+          <div class="stat">
+            <strong>Eceran</strong>
+            <span>Pilihan satuan</span>
+          </div>
+          <div class="stat">
+            <strong>Semua Usia</strong>
+            <span>Pria, wanita, dan anak</span>
           </div>
         </div>
       </div>
-    </section>
 
-    <div class="ticker">
-      <div><span>✦ BATIK PEKALONGAN</span><span>✦ KARYA BUDAYA</span><span>✦ GROSIR & ECERAN</span><span>✦ PILIHAN
-          MOTIF</span><span>✦ BATIK PEKALONGAN</span><span>✦ KARYA BUDAYA</span><span>✦ GROSIR & ECERAN</span><span>✦
-          PILIHAN MOTIF</span></div>
+      <div class="hero-photo reveal">
+        <img src="assets/batik-riziq-beranda.png"
+          alt="Foto toko Batik Riziq Pekalongan">
+        <div class="photo-label">
+          <strong>Batik Riziq</strong>
+          <span>Pilihan pakaian batik grosir dan eceran</span>
+        </div>
+      </div>
+
     </div>
+  </section>
 
-    <section id="tentang">
-      <div class="container about-grid">
-        <div class="about-art reveal">
-          <img src="assets/batik-riziq-toko.png" alt="Tampak depan toko Batik Riziq di Pekalongan" loading="lazy">
-        </div>
-        <div class="about-text reveal">
-          <div class="eyebrow">Cerita kami</div>
-          <h2>Menyediakan pakaian batik untuk pria, wanita, dan anak.</h2>
-          <p>Batik Riziq merupakan toko pakaian batik di Pekalongan. Produk yang ditawarkan meliputi kemeja batik pria, pakaian batik wanita, gamis wanita, serta pakaian batik anak usia 1–12 tahun. Tersedia pilihan untuk kebutuhan pribadi maupun usaha.</p>
-          <p>Tersedia pilihan model dan motif untuk berbagai kesempatan. Untuk pilihan ukuran, warna, dan ketersediaan stok, silakan tanyakan langsung kepada toko.</p>
-          <div class="checks"><span><b>✦</b> Pilihan pakaian beragam</span><span><b>✦</b> Grosir dan
-              eceran</span><span><b>✦</b> Untuk berbagai kebutuhan</span><span><b>✦</b> Layanan ramah</span></div><a
-            href="#kontak" class="btn">Tanyakan Produk ↗</a>
-        </div>
+  <!-- TICKER -->
+  <div class="ticker">
+    <div>
+      <span>✦ BATIK PEKALONGAN</span>
+      <span>✦ KARYA BUDAYA</span>
+      <span>✦ GROSIR & ECERAN</span>
+      <span>✦ PILIHAN MOTIF</span>
+      <span>✦ BATIK PEKALONGAN</span>
+      <span>✦ KARYA BUDAYA</span>
+      <span>✦ GROSIR & ECERAN</span>
+      <span>✦ PILIHAN MOTIF</span>
+    </div>
+  </div>
+
+  <!-- TENTANG -->
+  <section id="tentang">
+    <div class="container about-grid">
+
+      <div class="about-art reveal">
+        <img src="assets/batik-riziq-toko.png"
+          alt="Tampak depan toko Batik Riziq">
       </div>
-    </section>
 
-    <section class="products" id="produk">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">Pilihan pakaian</div>
-          <h2>Pakaian Batik untuk Semua</h2>
-          <p>Pilih kategori pakaian yang Anda cari. Tanyakan ukuran, warna, model, dan ketersediaan stok langsung kepada Batik Riziq.</p>
+      <div class="about-text reveal">
+        <div class="eyebrow">Cerita kami</div>
+
+        <h2>Menyediakan pakaian batik untuk pria, wanita, dan anak.</h2>
+
+        <p>
+          Batik Riziq merupakan toko pakaian batik di Pekalongan.
+          Produk yang ditawarkan meliputi kemeja batik pria,
+          pakaian batik wanita, gamis wanita, serta pakaian batik
+          anak usia 1–12 tahun.
+        </p>
+
+        <p>
+          Tersedia pilihan model dan motif untuk berbagai kesempatan.
+          Untuk pilihan ukuran, warna, dan ketersediaan stok,
+          silakan tanyakan langsung kepada toko.
+        </p>
+
+        <div class="checks">
+          <span><b>✦</b> Pilihan pakaian beragam</span>
+          <span><b>✦</b> Grosir dan eceran</span>
+          <span><b>✦</b> Untuk berbagai kebutuhan</span>
+          <span><b>✦</b> Layanan ramah</span>
         </div>
-        <div class="toolbar">
-          <div class="filters"><button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="pria">Pria</button><button class="filter" data-filter="wanita">Wanita</button><button class="filter" data-filter="anak">Anak</button></div><input class="search" id="searchInput" type="search" placeholder="Cari jenis pakaian..." aria-label="Cari pakaian">
-        </div>
-        <div class="product-grid" id="productGrid">
-          <article class="product-card" data-category="pria" data-name="kemeja batik pria laki-laki dewasa">
-            <div class="product-art">
-              <button class="product-photo-button" type="button" aria-label="Lihat foto kemeja batik pria ukuran penuh">
-                <img src="assets/kemeja-batik-pria.png" alt="Model mengenakan kemeja batik pria motif cokelat" loading="lazy">
-              </button>
-            </div>
-            <div class="product-info"><h3>Kemeja Batik Pria</h3><p>Pilihan kemeja batik pria untuk kegiatan sehari-hari, kerja, maupun acara resmi.</p>
-              <div class="product-bottom"><small>PAKAIAN PRIA</small><button onclick="askProduct('Kemeja Batik Pria')">Tanya produk ↗</button></div></div>
-          </article>
-          <article class="product-card" data-category="wanita" data-name="daster batik wanita perempuan">
-            <div class="product-art">
-              <button class="product-photo-button" type="button" aria-label="Lihat foto daster batik wanita ukuran penuh">
-                <img src="assets/daster-batik-wanita.png" alt="Model mengenakan daster batik wanita motif cokelat" loading="lazy">
-              </button>
-            </div>
-            <div class="product-info"><h3>Daster Batik Wanita</h3><p>Daster batik wanita dengan motif khas yang nyaman untuk dipakai sehari-hari.</p>
-              <div class="product-bottom"><small>DASTER WANITA</small><button onclick="askProduct('Daster Batik Wanita')">Tanya produk ↗</button></div></div>
-          </article>
-          <article class="product-card" data-category="wanita" data-name="gamis batik wanita muslimah">
-            <div class="product-art">
-              <button class="product-photo-button" type="button" aria-label="Lihat foto gamis batik wanita ukuran penuh">
-                <img src="assets/gamis-batik-wanita.png" alt="Model mengenakan gamis batik wanita merah" loading="lazy">
-              </button>
-            </div>
-            <div class="product-info"><h3>Gamis Batik Wanita</h3><p>Pilihan gamis batik wanita untuk tampilan anggun dan santun di berbagai acara.</p>
-              <div class="product-bottom"><small>GAMIS WANITA</small><button onclick="askProduct('Gamis Batik Wanita')">Tanya produk ↗</button></div></div>
-          </article>
-          <article class="product-card" data-category="anak" data-name="pakaian baju batik anak kecil laki laki perempuan umur usia 1 2 3 4 5 6 7 8 9 10 11 12 tahun">
-            <div class="product-art">
-              <button class="product-photo-button" type="button" aria-label="Lihat foto pakaian batik anak ukuran penuh">
-                <img src="assets/pakaian-batik-anak.png" alt="Anak mengenakan setelan batik biru" loading="lazy">
-              </button>
-            </div>
-            <div class="product-info"><h3>Pakaian Batik Anak</h3><p>Pilihan pakaian batik untuk anak usia 1–12 tahun. Ketersediaan ukuran mengikuti stok toko.</p>
-              <div class="product-bottom"><small>USIA 1–12 TAHUN</small><button onclick="askProduct('Pakaian Batik Anak usia 1–12 tahun')">Tanya produk ↗</button></div></div>
-          </article>
-        </div>
-        <div class="empty" id="emptyState">Koleksi tidak ditemukan. Coba kata kunci lain.</div>
+
+        <a href="#kontak" class="btn">Tanyakan Produk ↗</a>
       </div>
-    </section>
 
-    <section class="video-section" id="video">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">Slot video</div>
-          <h2>Video Produk</h2>
-        </div>
-        <div class="video-slot reveal">
-          <video class="video-slot-player" src="assets/video-produk-batik.mp4" controls playsinline preload="metadata"
-            aria-label="Video produk batik"></video>
-           <video class="video-slot-player" src="assets/WhatsApp Video 2026-12-25 at 14.54.44.mp4" controls playsinline preload="metadata"
-            aria-label="Video produk batik"></video>
-          <video class="video-slot-player" src="assets/WhatsApp Video 2026-12-25 at 14.54.16.mp4" controls playsinline preload="metadata"
-            aria-label="Video produk batik"></video>
-        </div>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="keunggulan">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">Alasan memilih kami</div>
-          <h2>Belanja pakaian batik lebih mudah</h2>
-          <p>Kami siap membantu Anda menemukan pilihan batik sesuai kebutuhan.</p>
-        </div>
-        <div class="features-grid">
-          <div class="feature reveal"><i>✧</i>
-            <h3>Beragam Pilihan</h3>
-            <p>Pilihan kemeja pria, pakaian wanita, gamis, dan pakaian anak.</p>
-          </div>
-          <div class="feature reveal"><i>◇</i>
-            <h3>Grosir & Eceran</h3>
-            <p>Melayani kebutuhan pembelian satuan maupun jumlah banyak.</p>
-          </div>
-          <div class="feature reveal"><i>❖</i>
-            <h3>Khas Pekalongan</h3>
-            <p>Pilihan pakaian batik dari Pekalongan untuk seluruh keluarga.</p>
-          </div>
-          <div class="feature reveal"><i>♡</i>
-            <h3>Layanan Ramah</h3>
-            <p>Silakan konsultasikan kebutuhan dan tanyakan ketersediaan produk.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="gallery" id="galeri">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow">Koleksi pakaian</div>
-          <h2>Koleksi Batik Riziq</h2>
-          <p>Lihat pilihan pakaian batik pria, wanita, dan beragam model lainnya.</p>
-        </div>
-        <div class="gallery-grid reveal">
-  <figure class="gallery-card"><img src="assets/rak-pakaian-batik.png" alt="Rak koleksi pakaian batik di toko" loading="lazy"><figcaption>Ragam pakaian batik dengan aneka motif.</figcaption></figure>
-  <figure class="gallery-card"><img src="assets/gamis-batik.png" alt="Dua gamis batik pada manekin" loading="lazy"><figcaption>Gamis batik wanita untuk berbagai acara.</figcaption></figure>
-  <figure class="gallery-card"><img src="assets/koleksi-toko-batik.png" alt="Aneka pakaian batik di dalam toko" loading="lazy"><figcaption>Koleksi pakaian batik di toko Batik Riziq.</figcaption></figure>
-  <figure class="gallery-card"><img src="assets/etalase-batik.png" alt="Etalase manekin dengan pakaian batik" loading="lazy"><figcaption>Beragam atasan dan bawahan batik.</figcaption></figure>
-  <figure class="gallery-card"><img src="assets/koleksi-busana-batik.png" alt="Koleksi busana batik pada manekin" loading="lazy"><figcaption>Pilihan model pakaian batik di toko.</figcaption></figure>
-  <figure class="gallery-card"><img src="assets/display-kemeja-batik.png" alt="Display kemeja batik dan pakaian lainnya" loading="lazy"><figcaption>Kemeja batik dan koleksi pakaian lainnya.</figcaption></figure>
-</div>
-        <div class="gallery-caption">Foto koleksi pakaian Batik Riziq, ditampilkan satu per satu.</div>
-      </div>
-    </section>
-
-    <section id="kontak">
-      <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <div class="eyebrow">Mari terhubung</div>
-          <h2>Ada yang ingin ditanyakan?</h2>
-          <p>Hubungi Batik Riziq untuk menanyakan kemeja batik pria, pakaian batik wanita, gamis, pakaian batik anak, ukuran, dan ketersediaan stok.
-            Kami siap membantu.</p>
-          <div class="contact-item"><span class="contact-icon">⌖</span>
-            <div><b>Batik Riziq</b><small>Pakaian Batik Pekalongan</small></div>
-          </div>
-          <div class="contact-item"><span class="contact-icon">☏</span>
-            <div><b>WhatsApp Admin</b><a href="https://wa.me/6285701701838" target="_blank"
-                rel="noopener noreferrer"><small>+62 857-0170-1838</small></a></div>
-          </div>
-          <div class="contact-item"><span class="contact-icon">▤</span>
-            <div><b>Grosir & Eceran</b><small>Kemeja pria, pakaian wanita, gamis, dan pakaian anak</small></div>
-          </div>
-          <div class="contact-item"><span class="contact-icon">◷</span>
-            <div><b>Jam operasional</b><small>Silakan konfirmasi jam buka melalui kontak toko.</small></div>
-          </div>
-          <div class="store-map">
-            <div class="store-map-head">
-              <div class="store-map-address">
-                <b>Lokasi toko</b>
-                <small>Jl. Raya Kertijayan No. 05, Jayan Tengah, Buaran, Kabupaten Pekalongan</small>
-              </div>
-              <a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=-6.928304%2C109.6561946"
-                target="_blank" rel="noopener noreferrer">Buka Maps ↗</a>
-            </div>
-            <iframe
-              src="https://maps.google.com/maps?q=Batik+Riziq%2C+Jl.+Raya+Kertijayan+No.+05%2C+Jayan+Tengah%2C+Kertijayan%2C+Buaran%2C+Pekalongan&amp;output=embed"
-              title="Peta lokasi toko Batik Riziq di Pekalongan" loading="lazy" allowfullscreen
-              referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </div>
-        </div>
-        <form class="contact-form reveal" id="contactForm">
-          <h3>Kirim pertanyaan</h3>
-          <div class="field"><label for="name">Nama</label><input id="name" required placeholder="Nama Anda"></div>
-          <div class="field"><label for="interest">Keperluan</label><select id="interest">
-              <option>Menanyakan produk</option>
-              <option>Pembelian eceran</option>
-              <option>Pembelian grosir</option>
-              <option>Informasi toko</option>
-            </select></div>
-          <div class="field"><label for="message">Pesan</label><textarea id="message" required
-              placeholder="Tuliskan jenis pakaian, ukuran, atau informasi yang ingin ditanyakan..."></textarea></div><button class="btn"
-            type="submit">Kirim melalui WhatsApp ↗</button>
-          <p style="font-size:10px;color:var(--muted);margin-bottom:0">Pesan akan dikirim langsung ke WhatsApp admin.</p>
-        </form>
-      </div>
-    </section>
-
-    <section style="padding-top:10px">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Bantuan</div>
-          <h2>Pertanyaan yang sering diajukan</h2>
-        </div>
-        <div class="faq-list">
-          <div class="faq-item"><button class="faq-q">Apakah melayani pembelian grosir dan eceran?<span
-                class="plus">+</span></button>
-            <div class="faq-a">Ya. Sesuai informasi pada toko, Batik Riziq melayani pembelian grosir maupun eceran.
-              Silakan hubungi toko untuk detail jumlah dan ketentuannya.</div>
-          </div>
-          <div class="faq-item"><button class="faq-q">Bagaimana cara mengetahui stok dan harga?<span
-                class="plus">+</span></button>
-            <div class="faq-a">Hubungi toko dan sebutkan jenis pakaian dan ukuran yang dicari agar ketersediaan serta
-              harga terbaru dapat dikonfirmasi.</div>
-          </div>
-          <div class="faq-item"><button class="faq-q">Apakah contoh koleksi di website pasti tersedia?<span
-                class="plus">+</span></button>
-            <div class="faq-a">Belum tentu. Kategori di website menunjukkan jenis pakaian yang dijual. Model, ukuran, dan stok dapat berubah; silakan konfirmasi langsung kepada toko.</div>
-          </div>
-          <div class="faq-item"><button class="faq-q">Bagaimana cara memesan?<span class="plus">+</span></button>
-            <div class="faq-a">Isi formulir pertanyaan di atas atau gunakan tombol WhatsApp untuk menghubungi admin.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
+  <!-- PRODUK -->
+  <section class="products" id="produk">
     <div class="container">
-      <div class="footer-grid">
-        <div><a class="brand" href="#beranda"><span class="brand-mark">R</span><span><strong style="color:#f4e8cc">BATIK
-                RIZIQ</strong><small style="color:#bdb6a6">PAKAIAN BATIK PEKALONGAN</small></span></a>
-          <p>Menyediakan kemeja batik pria, pakaian batik wanita, gamis wanita, dan pakaian batik anak usia 1–12 tahun. Grosir maupun eceran.</p>
+
+      <div class="section-head reveal">
+        <div class="eyebrow">Pilihan pakaian</div>
+        <h2>Pakaian Batik untuk Semua</h2>
+        <p>
+          Pilih kategori pakaian yang Anda cari.
+          Tanyakan ukuran, warna, model, dan ketersediaan stok
+          langsung kepada Batik Riziq.
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters">
+          <button class="filter active" data-filter="all">Semua</button>
+          <button class="filter" data-filter="pria">Pria</button>
+          <button class="filter" data-filter="wanita">Wanita</button>
+          <button class="filter" data-filter="anak">Anak</button>
         </div>
-        <div>
-          <h3>Navigasi</h3>
-          <div class="footer-links"><a href="#tentang">Tentang Kami</a><a href="#produk">Koleksi</a><a
-              href="#keunggulan">Keunggulan</a><a href="#galeri">Galeri</a></div>
+
+        <input class="search" id="searchInput"
+          type="search" placeholder="Cari jenis pakaian..."
+          aria-label="Cari pakaian">
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card"
+          data-category="pria"
+          data-name="kemeja batik pria laki-laki dewasa">
+
+          <div class="product-art">
+            <button class="product-photo-button" type="button">
+              <img src="assets/kemeja-batik-pria.png"
+                alt="Kemeja batik pria">
+            </button>
+          </div>
+
+          <div class="product-info">
+            <h3>Kemeja Batik Pria</h3>
+            <p>
+              Pilihan kemeja batik pria untuk kegiatan sehari-hari,
+              kerja, maupun acara resmi.
+            </p>
+            <div class="product-bottom">
+              <small>PAKAIAN PRIA</small>
+              <button onclick="askProduct('Kemeja Batik Pria')">
+                Tanya produk ↗
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card"
+          data-category="wanita"
+          data-name="daster batik wanita perempuan">
+
+          <div class="product-art">
+            <button class="product-photo-button" type="button">
+              <img src="assets/daster-batik-wanita.png"
+                alt="Daster batik wanita">
+            </button>
+          </div>
+
+          <div class="product-info">
+            <h3>Daster Batik Wanita</h3>
+            <p>
+              Daster batik wanita dengan motif khas
+              yang nyaman untuk dipakai sehari-hari.
+            </p>
+            <div class="product-bottom">
+              <small>DASTER WANITA</small>
+              <button onclick="askProduct('Daster Batik Wanita')">
+                Tanya produk ↗
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card"
+          data-category="wanita"
+          data-name="gamis batik wanita muslimah">
+
+          <div class="product-art">
+            <button class="product-photo-button" type="button">
+              <img src="assets/gamis-batik-wanita.png"
+                alt="Gamis batik wanita">
+            </button>
+          </div>
+
+          <div class="product-info">
+            <h3>Gamis Batik Wanita</h3>
+            <p>
+              Pilihan gamis batik wanita untuk tampilan
+              anggun dan santun di berbagai acara.
+            </p>
+            <div class="product-bottom">
+              <small>GAMIS WANITA</small>
+              <button onclick="askProduct('Gamis Batik Wanita')">
+                Tanya produk ↗
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card"
+          data-category="anak"
+          data-name="pakaian batik anak usia 1 sampai 12 tahun">
+
+          <div class="product-art">
+            <button class="product-photo-button" type="button">
+              <img src="assets/pakaian-batik-anak.png"
+                alt="Pakaian batik anak">
+            </button>
+          </div>
+
+          <div class="product-info">
+            <h3>Pakaian Batik Anak</h3>
+            <p>
+              Pilihan pakaian batik untuk anak usia 1–12 tahun.
+              Ketersediaan ukuran mengikuti stok toko.
+            </p>
+            <div class="product-bottom">
+              <small>USIA 1–12 TAHUN</small>
+              <button onclick="askProduct('Pakaian Batik Anak usia 1–12 tahun')">
+                Tanya produk ↗
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState">
+        Koleksi tidak ditemukan. Coba kata kunci lain.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="video-section" id="video">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="eyebrow">Koleksi video</div>
+        <h2>Video Produk</h2>
+        <p>Lihat koleksi pakaian batik Batik Riziq.</p>
+      </div>
+
+      <div class="video-slot">
+
+        <video class="video-slot-player"
+          controls
+          playsinline
+          preload="metadata"
+          aria-label="Video produk batik pertama">
+          <source
+            src="assets/WhatsApp Video 2026-12-25 at 14.54.44.mp4"
+            type="video/mp4">
+          Browser Anda tidak mendukung pemutaran video.
+        </video>
+
+        <video class="video-slot-player"
+          controls
+          playsinline
+          preload="metadata"
+          aria-label="Video produk batik kedua">
+          <source
+            src="assets/WhatsApp Video 2026-12-25 at 14.54.16.mp4"
+            type="video/mp4">
+          Browser Anda tidak mendukung pemutaran video.
+        </video>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section id="keunggulan">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="eyebrow">Alasan memilih kami</div>
+        <h2>Belanja pakaian batik lebih mudah</h2>
+        <p>Kami siap membantu Anda menemukan pilihan batik sesuai kebutuhan.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature reveal">
+          <i>✧</i>
+          <h3>Beragam Pilihan</h3>
+          <p>Pilihan kemeja pria, pakaian wanita, gamis, dan pakaian anak.</p>
         </div>
-        <div>
-          <h3>Informasi</h3>
-          <p>Batik Riziq<br>Kerajinan Batik Pekalongan<br>Pilihan pakaian batik grosir dan eceran</p><a
-            href="#kontak" style="color:#e6c879">Hubungi toko ↗</a>
+
+        <div class="feature reveal">
+          <i>◇</i>
+          <h3>Grosir & Eceran</h3>
+          <p>Melayani kebutuhan pembelian satuan maupun jumlah banyak.</p>
+        </div>
+
+        <div class="feature reveal">
+          <i>❖</i>
+          <h3>Khas Pekalongan</h3>
+          <p>Pilihan pakaian batik dari Pekalongan untuk seluruh keluarga.</p>
+        </div>
+
+        <div class="feature reveal">
+          <i>♡</i>
+          <h3>Layanan Ramah</h3>
+          <p>Silakan konsultasikan kebutuhan dan tanyakan ketersediaan produk.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section class="gallery" id="galeri">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="eyebrow">Koleksi pakaian</div>
+        <h2>Koleksi Batik Riziq</h2>
+        <p>Lihat pilihan pakaian batik pria, wanita, dan beragam model lainnya.</p>
+      </div>
+
+      <div class="gallery-grid reveal">
+
+        <figure class="gallery-card">
+          <img src="assets/rak-pakaian-batik.png" alt="Rak koleksi pakaian batik">
+          <figcaption>Ragam pakaian batik dengan aneka motif.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="assets/gamis-batik.png" alt="Gamis batik wanita">
+          <figcaption>Gamis batik wanita untuk berbagai acara.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="assets/koleksi-toko-batik.png" alt="Koleksi toko batik">
+          <figcaption>Koleksi pakaian batik di toko Batik Riziq.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="assets/etalase-batik.png" alt="Etalase pakaian batik">
+          <figcaption>Beragam atasan dan bawahan batik.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="assets/koleksi-busana-batik.png" alt="Koleksi busana batik">
+          <figcaption>Pilihan model pakaian batik di toko.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="assets/display-kemeja-batik.png" alt="Display kemeja batik">
+          <figcaption>Kemeja batik dan koleksi pakaian lainnya.</figcaption>
+        </figure>
+
+      </div>
+
+      <div class="gallery-caption">
+        Foto koleksi pakaian Batik Riziq.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <div class="container contact-grid">
+
+      <div class="contact-copy reveal">
+        <div class="eyebrow">Mari terhubung</div>
+        <h2>Ada yang ingin ditanyakan?</h2>
+
+        <p>
+          Hubungi Batik Riziq untuk menanyakan kemeja batik pria,
+          pakaian batik wanita, gamis, pakaian batik anak,
+          ukuran, dan ketersediaan stok.
+        </p>
+
+        <div class="contact-item">
+          <span class="contact-icon">⌖</span>
+          <div>
+            <b>Batik Riziq</b>
+            <small>Pakaian Batik Pekalongan</small>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">☏</span>
+          <div>
+            <b>WhatsApp Admin</b>
+            <a href="https://wa.me/6285701701838" target="_blank">
+              <small>+62 857-0170-1838</small>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">▤</span>
+          <div>
+            <b>Grosir & Eceran</b>
+            <small>Kemeja pria, pakaian wanita, gamis, dan pakaian anak</small>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">◷</span>
+          <div>
+            <b>Jam operasional</b>
+            <small>Silakan konfirmasi jam buka melalui kontak toko.</small>
+          </div>
+        </div>
+
+        <div class="store-map">
+          <div class="store-map-head">
+            <div class="store-map-address">
+              <b>Lokasi toko</b>
+              <small>Jl. Raya Kertijayan No. 05, Jayan Tengah, Buaran, Kabupaten Pekalongan</small>
+            </div>
+            <a class="map-link"
+              href="https://www.google.com/maps/dir/?api=1&destination=-6.928304%2C109.6561946"
+              target="_blank">Buka Maps ↗</a>
+          </div>
+
+          <iframe
+            src="https://maps.google.com/maps?q=Batik+Riziq%2C+Jl.+Raya+Kertijayan+No.+05%2C+Jayan+Tengah%2C+Kertijayan%2C+Buaran%2C+Pekalongan&output=embed"
+            title="Peta lokasi toko Batik Riziq"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
         </div>
       </div>
-      <div class="copyright"><span>© <span id="year"></span> Batik Riziq. Semua hak dilindungi.</span><span>Dibuat
-          dengan kecintaan pada budaya batik Indonesia.</span></div>
-    </div>
-  </footer>
-  <a class="float-wa" id="waFloat" href="https://wa.me/6285701701838?text=Halo%20Admin%20Batik%20Riziq"
-    target="_blank" rel="noopener noreferrer">☏ Hubungi Admin</a><button class="to-top" id="toTop"
-    aria-label="Kembali ke atas">↑</button>
-  <script src="script.js" defer></script>
-  <dialog class="photo-dialog" id="photoDialog" aria-label="Foto detail pakaian batik">
-    <button class="photo-dialog-close" id="closePhotoDialog" type="button" aria-label="Tutup foto">×</button>
-    <img id="photoDialogImage" src="assets/kemeja-batik-pria.png" alt="Tampilan penuh kemeja batik pria motif cokelat">
-  </dialog>
-</body>
 
+      <form class="contact-form reveal" id="contactForm">
+        <h3>Kirim pertanyaan</h3>
+
+        <div class="field">
+          <label for="name">Nama</label>
+          <input id="name" required placeholder="Nama Anda">
+        </div>
+
+        <div class="field">
+          <label for="interest">Keperluan</label>
+          <select id="interest">
+            <option>Menanyakan produk</option>
+            <option>Pembelian eceran</option>
+            <option>Pembelian grosir</option>
+            <option>Informasi toko</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Pesan</label>
+          <textarea id="message" required
+            placeholder="Tuliskan jenis pakaian, ukuran, atau informasi yang ingin ditanyakan..."></textarea>
+        </div>
+
+        <button class="btn" type="submit">
+          Kirim melalui WhatsApp ↗
+        </button>
+
+        <p class="form-note">
+          Pesan akan dikirim langsung ke WhatsApp admin.
+        </p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container">
+
+      <div class="section-head">
+        <div class="eyebrow">Bantuan</div>
+        <h2>Pertanyaan yang sering diajukan</h2>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q">
+            Apakah melayani pembelian grosir dan eceran?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a">
+            Ya. Batik Riziq melayani pembelian grosir maupun eceran.
+            Silakan hubungi toko untuk detail jumlah dan ketentuannya.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            Bagaimana cara mengetahui stok dan harga?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a">
+            Hubungi toko dan sebutkan jenis pakaian dan ukuran yang dicari
+            agar ketersediaan serta harga terbaru dapat dikonfirmasi.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            Apakah contoh koleksi di website pasti tersedia?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a">
+            Belum tentu. Model, ukuran, dan stok dapat berubah;
+            silakan konfirmasi langsung kepada toko.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            Bagaimana cara memesan?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a">
+            Isi formulir pertanyaan di atas atau gunakan tombol WhatsApp
+            untuk menghubungi admin.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <a class="brand" href="#beranda">
+          <span class="brand-mark">R</span>
+          <span>
+            <strong style="color:#f4e8cc">BATIK RIZIQ</strong>
+            <small style="color:#bdb6a6">PAKAIAN BATIK PEKALONGAN</small>
+          </span>
+        </a>
+
+        <p>
+          Menyediakan kemeja batik pria, pakaian batik wanita,
+          gamis wanita, dan pakaian batik anak usia 1–12 tahun.
+          Grosir maupun eceran.
+        </p>
+      </div>
+
+      <div>
+        <h3>Navigasi</h3>
+        <div class="footer-links">
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#produk">Koleksi</a>
+          <a href="#keunggulan">Keunggulan</a>
+          <a href="#galeri">Galeri</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Informasi</h3>
+        <p>
+          Batik Riziq<br>
+          Pakaian Batik Pekalongan<br>
+          Pilihan pakaian batik grosir dan eceran
+        </p>
+        <a href="#kontak" style="color:#e6c879">Hubungi toko ↗</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      <span>© <span id="year"></span> Batik Riziq. Semua hak dilindungi.</span>
+      <span>Dibuat dengan kecintaan pada budaya batik Indonesia.</span>
+    </div>
+
+  </div>
+</footer>
+
+<a class="float-wa" id="waFloat"
+  href="https://wa.me/6285701701838?text=Halo%20Admin%20Batik%20Riziq"
+  target="_blank">
+  ☏ Hubungi Admin
+</a>
+
+<button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+
+<script src="script.js" defer></script>
+
+<dialog class="photo-dialog" id="photoDialog"
+  aria-label="Foto detail pakaian batik">
+  <button class="photo-dialog-close" id="closePhotoDialog"
+    type="button" aria-label="Tutup foto">×</button>
+  <img id="photoDialogImage"
+    src="assets/kemeja-batik-pria.png"
+    alt="Tampilan penuh kemeja batik pria">
+</dialog>
+
+</body>
 </html>
